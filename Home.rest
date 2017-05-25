@@ -13,7 +13,7 @@ Installation
   chmod +x /usr/lib64/nagios/plugins/check_ansible-playbook
 
 
-Ex: Add the lines below in the file /etc/sudoers.d/check_ansible-playbook
+Add the lines below in the file ``/etc/sudoers.d/check_ansible-playbook``
 
 ::
 
