@@ -17,6 +17,7 @@ Add the lines below in the file ``/etc/sudoers.d/check_ansible-playbook``
   Defaults:icinga !requiretty
   icinga ALL=(ALL) NOPASSWD: /usr/lib64/nagios/plugins/check_ansible-playbook
 
+
 Setup Icinga to use the service
 -------------------------------
   On the Icinga server
@@ -49,7 +50,7 @@ Define a service that will execute this play-book
     }
 
 Define the checkcommand
-  The checkcommand will translate the the icinga2 to the actual variable if used. The examble below is all static.
+  The checkcommand will translate the the icinga2 to the actual variable if used. The example below is all static.
 
 ::
 
