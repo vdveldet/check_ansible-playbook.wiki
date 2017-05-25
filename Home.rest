@@ -1,6 +1,3 @@
-Welcome to the check_ansible-playbook wiki!
-============================================
-
 Installation
 -------------
   On the ansible server
