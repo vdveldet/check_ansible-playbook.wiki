@@ -40,6 +40,7 @@ Setup Icinga to use the service
     }
 
 Define a service that will execute this play-book
+  The example below uses a ansible variable
 
 ::
 
@@ -51,6 +52,7 @@ Define a service that will execute this play-book
     }
 
 Define the checkcommand
+  The checkcommand will translate the the icinga2 to the actual variable if used. The examble below is all static.
 
 ::
 
@@ -76,4 +78,5 @@ Define the checkcommand
                               required = true
                             }
             }
-    For the ansible host set the variable to 1 and the playbook will be executed.
+
+For the ansible host set the variable to 1 and the playbook will be executed.
