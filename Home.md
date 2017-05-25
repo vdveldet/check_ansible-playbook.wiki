@@ -14,6 +14,7 @@ icinga ALL=(ALL) NOPASSWD: /usr/lib64/nagios/plugins/check_ansible-playbook
 
 Setup Icinga to use the service
 Define a new template and check interval
+
 template Service "ansible-service" {
   max_check_attempts = 5
   check_interval = 1h
@@ -21,6 +22,7 @@ template Service "ansible-service" {
 }
 
 Define a service that will execute this play-book
+
 apply Service "ansible-playbook" {
   import "ansible-service"
 
