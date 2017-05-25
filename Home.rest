@@ -35,7 +35,7 @@ Setup Icinga to use the service
 
     template Service "ansible-service" {
       max_check_attempts = 5
-      check_interval = 1h
+      check_interval = 1h # determine the frequency of your check carefully
       retry_interval = 30s
     }
 
